@@ -1,0 +1,19 @@
+1. Các thực thể
+Sinh viên
+Môn học
+Mục tiêu học tập
+2. Các thuộc tính cơ bản
+Sinh viên:
+Môn học
+mã môn học
+tên môn
+số tín chỉ
+Mục tiêu học tập:
+không được đề cập cụ thể thuộc tính nào, chỉ biết là có nội dung mục tiêu
+Mối quan hệ giữa các thực thể:
+Một sinh viên học nhiều môn học
+→ Quan hệ: Sinh viên (1) – (N) Môn học
+Mỗi môn học có nhiều mục tiêu học tập
+→ Quan hệ: Môn học (1) – (N) Mục tiêu học tập
+Mỗi mục tiêu học tập chỉ thuộc về một môn học
+→ Quan hệ: Mục tiêu học tập (N) – (1) Môn học
